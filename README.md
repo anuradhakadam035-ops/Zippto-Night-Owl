@@ -113,16 +113,20 @@ Zippto_Night_Owl_Analysis/
 │   ├── app.py
 │   ├── requirements.txt
 │   └── data/
+│       ├── analysis_orders.csv
+│       ├── experiment_assignment.csv
+│       ├── rider_cost.csv
+│       └── stores.csv
 │
-├── notebooks/
 ├── reports/
 │   ├── Zippto_CFO_Recommendation_Memo.docx
 │   └── Zippto_AI_Usage_Reflection.docx
 │
-├── sql/
 ├── 01_Zippto_Night_Owl_Analysis.ipynb
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+├── night_refunds_by_city.csv
+└── night_refunds_by_hour.csv
 ```
 
 ## 8. How to Run the Dashboard
